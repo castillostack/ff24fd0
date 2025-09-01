@@ -23,7 +23,7 @@
         "jasongrimes/paginator": "^1.0",
         "kint-php/kint": "^6.0",
         "monolog/monolog": "^3.9",
-        "php-di/php-di": "^7.0",
+        "php-di/php-di": "^7.1",
         "respect/validation": "^2.4",
         "slim/psr7": "^1.7",
         "slim/slim": "^4.14",
