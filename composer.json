@@ -19,7 +19,7 @@
         "ext-json": "*",
         "aura/session": "^4.0",
         "doctrine/dbal": "^4.2",
-        "doctrine/orm": "^3.5",
+        "doctrine/orm": "^3.6",
         "jasongrimes/paginator": "^1.0",
         "kint-php/kint": "^6.0",
         "monolog/monolog": "^3.9",
