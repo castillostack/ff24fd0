@@ -35,7 +35,7 @@
         "doctrine/migrations": "^3.9",
         "filp/whoops": "^2.18",
         "jangregor/phpstan-prophecy": "^2.2",
-        "phpspec/prophecy-phpunit": "^2.4",
+        "phpspec/prophecy-phpunit": "^2.5",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^9.6",
