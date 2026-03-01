@@ -22,7 +22,7 @@
         "doctrine/orm": "^3.5",
         "jasongrimes/paginator": "^1.0",
         "kint-php/kint": "^6.0",
-        "monolog/monolog": "^3.9",
+        "monolog/monolog": "^3.10",
         "php-di/php-di": "^7.0",
         "respect/validation": "^2.4",
         "slim/psr7": "^1.7",
